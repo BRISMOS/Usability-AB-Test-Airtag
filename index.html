@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Test A/B - Air Tracker (tipo AirTag)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Barra superior tipo Amazon (simple) -->
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand__logo">amazon</span><span class="brand__dot">.com</span>
+      <span class="ship">Enviar a <strong>Ecuador</strong></span>
+    </div>
+
+    <div class="search">
+      <select aria-label="Categorías">
+        <option>Todos</option>
+        <option>Electrónica</option>
+        <option>Accesorios</option>
+      </select>
+      <input aria-label="Buscar" type="text" value="airtag" />
+      <button id="btnBuscar" type="button">🔍</button>
+    </div>
+
+    <nav class="nav">
+      <span class="small">Hola, Identifícate</span>
+      <span class="nav__strong">Cuenta y Listas</span>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 class="title">Resultados de búsqueda: “airtag”</h1>
+    <p class="subtitle">
+      Selecciona el producto que te genera más confianza y te haría más probable comprarlo.
+      (A = control, B = optimizado)
+    </p>
+
+    <section class="grid">
+      <!-- =========================
+           PRODUCTO A (CONTROL)
+      ========================== -->
+      <article class="card" aria-label="Versión A">
+        <div class="tag tag--a">VERSIÓN A (Control)</div>
+
+        <div class="row">
+          <!-- Galería lateral (4 miniaturas + principal) -->
+          <div class="gallery">
+            <div class="thumbnails">
+              <img src="assets/airtag_1.jpg" alt="AirTag vista 1">
+              <img src="assets/airtag_2.jpg" alt="AirTag vista 2">
+              <img src="assets/airtag_3.jpg" alt="AirTag vista 3">
+              <img src="assets/airtag_4.jpg" alt="AirTag vista 4">
+            </div>
+
+            <div class="main-image">
+              <img src="assets/airtag_1.jpg" alt="AirTag principal">
+            </div>
+          </div>
+
+          <!-- Info del producto -->
+          <div class="info">
+            <h2 class="product-title">
+              Paquete de 4 etiquetas Air Tracker: rastreador Bluetooth inteligente, funciona con Apple Find My (solo iOS),
+              localizador de etiquetas para llaves, equipaje
+            </h2>
+
+            <div class="rating">
+              <span class="stars">★★★★☆</span>
+              <span class="muted">(187)</span>
+              <span class="muted">• 9K+ comprados el mes pasado</span>
+            </div>
+
+            <div class="price">
+              <span class="currency">US$</span><span class="amount">29</span><span class="cents">99</span>
+              <span class="muted strike">Típico: US$49.99</span>
+            </div>
+
+            <div class="ship muted">
+              Entrega GRATIS entre el 9 - 23 de ene a Ecuador en US$99 de artículos elegibles
+            </div>
+
+            <!-- Botón estándar -->
+            <button class="btn btn--standard" data-choice="A">
+              Agregar al carrito
+            </button>
+
+            <p class="note muted">
+              (A: Presentación estándar. Beneficios no resaltados cerca del botón.)
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- =========================
+           PRODUCTO B (OPTIMIZADO)
+      ========================== -->
+      <article class="card card--highlight" aria-label="Versión B">
+        <div class="tag tag--b">VERSIÓN B (Optimizada)</div>
+
+        <div class="row">
+          <!-- Galería lateral (MISMAS imágenes) -->
+          <div class="gallery">
+            <div class="thumbnails">
+              <img src="assets/airtag_1.jpg" alt="AirTag vista 1">
+              <img src="assets/airtag_2.jpg" alt="AirTag vista 2">
+              <img src="assets/airtag_3.jpg" alt="AirTag vista 3">
+              <img src="assets/airtag_4.jpg" alt="AirTag vista 4">
+            </div>
+
+            <div class="main-image">
+              <img src="assets/airtag_1.jpg" alt="AirTag principal">
+            </div>
+          </div>
+
+          <!-- Info del producto -->
+          <div class="info">
+            <h2 class="product-title">
+              Air Tracker (Pack x4) compatible con Apple Find My (iOS) — Localiza llaves y equipaje fácil
+            </h2>
+
+            <div class="rating">
+              <span class="stars">★★★★☆</span>
+              <span class="muted">(187)</span>
+              <span class="muted">• 9K+ comprados el mes pasado</span>
+            </div>
+
+            <div class="price">
+              <span class="currency">US$</span><span class="amount">29</span><span class="cents">99</span>
+              <span class="muted strike">Típico: US$49.99</span>
+            </div>
+
+            <!-- Beneficios cerca del CTA -->
+            <ul class="bullets" aria-label="Beneficios clave">
+              <li>✅ Sin suscripción (Apple Find My)</li>
+              <li>✅ Alerta si lo dejas atrás (modo perdido)</li>
+              <li>✅ IP67 resistente al agua/polvo</li>
+              <li>✅ Batería reemplazable (hasta 1 año)</li>
+              <li class="warn">⚠️ Solo iOS (no Android)</li>
+            </ul>
+
+            <div class="ship muted">
+              Entrega GRATIS entre el 9 - 23 de ene a Ecuador en US$99 de artículos elegibles
+            </div>
+
+            <!-- Botón optimizado -->
+            <button class="btn btn--cta" data-choice="B">
+              Comprar / Agregar al carrito
+            </button>
+
+            <p class="note muted">
+              (B: Botón más visible + beneficios junto a la acción.)
+            </p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- =========================
+         Resultados (local)
+    ========================== -->
+    <section class="results">
+      <div class="results__box">
+        <h3>Resultados (conteo local)</h3>
+        <p class="muted">Cada clic cuenta como preferencia. Se guarda en este navegador (localStorage).</p>
+
+        <div class="counts">
+          <div class="count">
+            <div class="count__label">Preferencias A</div>
+            <div id="countA" class="count__value">0</div>
+          </div>
+          <div class="count">
+            <div class="count__label">Preferencias B</div>
+            <div id="countB" class="count__value">0</div>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button id="btnReset" class="btn btn--ghost" type="button">Reiniciar conteo</button>
+          <button id="btnExport" class="btn btn--ghost" type="button">Exportar JSON</button>
+        </div>
+
+        <pre id="exportBox" class="export" aria-label="Exportación"></pre>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
